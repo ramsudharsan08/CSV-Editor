@@ -1,0 +1,52 @@
+.csv-table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 600px;
+  background: #fff;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--box-shadow);
+}
+
+.csv-table th, .csv-table td {
+  border: 1px solid #e3e3e3;
+  padding: 10px 8px;
+  text-align: left;
+}
+
+.csv-table th {
+  background: var(--table-header);
+  cursor: pointer;
+  user-select: none;
+  font-weight: 600;
+}
+
+.csv-table tr:hover td {
+  background: var(--table-row-hover);
+}
+
+.csv-table tr.modified-row {
+  background: var(--modified-row);
+}
+
+.csv-table td.modified-cell input {
+  background: var(--modified-cell);
+}
+
+.csv-table input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-size: 1em;
+  padding: 2px 4px;
+}
+
+@media (max-width: 700px) {
+  .csv-table {
+    font-size: 12px;
+    min-width: 300px;
+  }
+  .csv-table th, .csv-table td {
+    padding: 6px 4px;
+  }
+}

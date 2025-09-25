@@ -1,0 +1,43 @@
+@import './variables.css';
+
+body {
+  background: var(--background);
+  font-family: var(--font-family);
+  margin: 0;
+}
+
+.app-layout {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 32px;
+  color: #888;
+  font-size: 0.9em;
+}
+
+main {
+  width: 100%;
+}
+
+@media (max-width: 700px) {
+  .app-layout {
+    padding: 8px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  header h1 {
+    font-size: 1.3em;
+  }
+}

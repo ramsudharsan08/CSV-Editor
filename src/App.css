@@ -1,0 +1,28 @@
+
+.App {
+  font-family: sans-serif;
+}
+
+.csv-table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 600px;
+}
+
+.csv-table th, .csv-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.csv-table th {
+  background: #f8f9fa;
+  position: sticky;
+  top: 0;
+}
+
+@media (max-width: 700px) {
+  .csv-table {
+    font-size: 12px;
+    min-width: 300px;
+  }
+}
